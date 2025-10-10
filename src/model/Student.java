@@ -12,4 +12,23 @@ public class Student {
         this.grades = grades;
 
     }
+
+    public int findHighestGrade() {
+        int max = grades[0];
+        for (int i = 0; i < grades.length; i++) {
+            if (grades[i] > max)
+                max = grades[i];
+
+
+        }
+        return max;
+    }
+
+    public double findAverageGrade() {
+        int sum = 0;
+        for (int value : grades) {
+            sum += value;
+        }
+        return (double) sum / grades.length;
+    }
 }
