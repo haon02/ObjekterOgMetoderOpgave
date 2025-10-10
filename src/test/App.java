@@ -45,6 +45,5 @@ public class App {
         System.out.println();
         System.out.println("Gennemsnit for hele " + team1.name + " er " + team1.findAverageGrade());
         System.out.println("Gennemsnit for hele " + team2.name + " er " + team2.findAverageGrade());
-        System.out.println("SLET DENNE ");
     }
 }
