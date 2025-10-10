@@ -58,6 +58,8 @@ public class Team {
         }
         return (double) sum / count;
     }
+            System.out.println("SLET DENNE ");
+
 }
 
 

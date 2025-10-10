@@ -31,4 +31,6 @@ public class Student {
         }
         return (double) sum / grades.length;
     }
+            System.out.println("SLET DENNE ");
+
 }
